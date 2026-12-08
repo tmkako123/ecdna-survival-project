@@ -1,0 +1,20 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+Metric unit tests passed (KM, Uno C, IPCW Brier, oracle error, guards).
+Simulation tests passed.
+Core unit tests passed (folds, grid, step curves, tiny forest, outcome isolation).
+Pilot: 100 trees, seed 5101
+Pilot: 500 trees, seed 5101
+Pilot: 1000 trees, seed 5101
+Pilot: 100 trees, seed 5102
+Pilot: 500 trees, seed 5102
+Pilot: 1000 trees, seed 5102
+Pilot: 100 trees, seed 5103
+Pilot: 500 trees, seed 5103
+Pilot: 1000 trees, seed 5103
+2026-12-07 23:54:24.623 R[37396:33859938] XType: Using static font registry.
+Completed pilot; outputs: /Users/twilightsparkle/Documents/ChatGPT/Graduate Courses/output/project2_source_audit_20261207/working_project/results/audit_pilot_20261207

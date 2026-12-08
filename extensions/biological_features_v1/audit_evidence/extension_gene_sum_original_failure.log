@@ -1,0 +1,14 @@
+test_auxiliary_sums_are_accurate_and_seed_independent (gene_sum_regression.GeneSumReproducibilityTests) ... FAIL
+
+======================================================================
+FAIL: test_auxiliary_sums_are_accurate_and_seed_independent (gene_sum_regression.GeneSumReproducibilityTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "src/test_gene_sum_reproducibility.py", line 66, in test_auxiliary_sums_are_accurate_and_seed_independent
+    self.assertEqual(float(donor[prefix + "_cn_sum"]), 10000000000000002.0)
+AssertionError: 1e+16 != 1.0000000000000002e+16
+
+----------------------------------------------------------------------
+Ran 1 test in 0.126s
+
+FAILED (failures=1)

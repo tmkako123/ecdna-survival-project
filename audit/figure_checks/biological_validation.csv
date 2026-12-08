@@ -1,0 +1,77 @@
+"check","passed"
+"all expected aggregate input rows",TRUE
+"performance mean primary M1",TRUE
+"performance mean primary M2",TRUE
+"performance mean primary M3",TRUE
+"performance mean primary M4",TRUE
+"performance mean primary M5",TRUE
+"performance mean sensitivity M1",TRUE
+"performance mean sensitivity M2",TRUE
+"performance mean sensitivity M3",TRUE
+"performance mean sensitivity M4",TRUE
+"performance mean sensitivity M5",TRUE
+"paired arithmetic primary 1 M2-M1",TRUE
+"paired arithmetic sensitivity 1 M2-M1",TRUE
+"paired arithmetic primary 2 M2-M1",TRUE
+"paired arithmetic primary 3 M2-M1",TRUE
+"paired arithmetic primary 1 M3-M2",TRUE
+"paired arithmetic sensitivity 1 M3-M2",TRUE
+"paired arithmetic primary 2 M3-M2",TRUE
+"paired arithmetic primary 3 M3-M2",TRUE
+"paired arithmetic primary 1 M4-M2",TRUE
+"paired arithmetic sensitivity 1 M4-M2",TRUE
+"paired arithmetic primary 2 M4-M2",TRUE
+"paired arithmetic primary 3 M4-M2",TRUE
+"paired arithmetic primary 1 M5-M2",TRUE
+"paired arithmetic sensitivity 1 M5-M2",TRUE
+"paired arithmetic primary 2 M5-M2",TRUE
+"paired arithmetic primary 3 M5-M2",TRUE
+"delta mean primary M2-M1",TRUE
+"delta mean sensitivity M2-M1",TRUE
+"delta mean primary M3-M2",TRUE
+"delta mean sensitivity M3-M2",TRUE
+"delta mean primary M4-M2",TRUE
+"delta mean sensitivity M4-M2",TRUE
+"delta mean primary M5-M2",TRUE
+"delta mean sensitivity M5-M2",TRUE
+"Figure 5 one paired row M2-M1 uno_c 1",TRUE
+"Figure 5 one paired row M2-M1 uno_c 2",TRUE
+"Figure 5 one paired row M2-M1 uno_c 3",TRUE
+"Figure 5 one paired row M2-M1 ibs 1",TRUE
+"Figure 5 one paired row M2-M1 ibs 2",TRUE
+"Figure 5 one paired row M2-M1 ibs 3",TRUE
+"Figure 5 one paired row M3-M2 uno_c 1",TRUE
+"Figure 5 one paired row M3-M2 uno_c 2",TRUE
+"Figure 5 one paired row M3-M2 uno_c 3",TRUE
+"Figure 5 one paired row M3-M2 ibs 1",TRUE
+"Figure 5 one paired row M3-M2 ibs 2",TRUE
+"Figure 5 one paired row M3-M2 ibs 3",TRUE
+"Figure 5 one paired row M4-M2 uno_c 1",TRUE
+"Figure 5 one paired row M4-M2 uno_c 2",TRUE
+"Figure 5 one paired row M4-M2 uno_c 3",TRUE
+"Figure 5 one paired row M4-M2 ibs 1",TRUE
+"Figure 5 one paired row M4-M2 ibs 2",TRUE
+"Figure 5 one paired row M4-M2 ibs 3",TRUE
+"Figure 5 one paired row M5-M2 uno_c 1",TRUE
+"Figure 5 one paired row M5-M2 uno_c 2",TRUE
+"Figure 5 one paired row M5-M2 uno_c 3",TRUE
+"Figure 5 one paired row M5-M2 ibs 1",TRUE
+"Figure 5 one paired row M5-M2 ibs 2",TRUE
+"Figure 5 one paired row M5-M2 ibs 3",TRUE
+"Figure 5 has 32 pairs",TRUE
+"Figure 5 includes all five models",TRUE
+"Figure 5 mean preserved M2-M1 uno_c",TRUE
+"Figure 5 mean preserved M2-M1 ibs",TRUE
+"Figure 5 mean preserved M3-M2 uno_c",TRUE
+"Figure 5 mean preserved M3-M2 ibs",TRUE
+"Figure 5 mean preserved M4-M2 uno_c",TRUE
+"Figure 5 mean preserved M4-M2 ibs",TRUE
+"Figure 5 mean preserved M5-M2 uno_c",TRUE
+"Figure 5 mean preserved M5-M2 ibs",TRUE
+"Figure 6 has all eighteen mean histology pairs",TRUE
+"Figure 6 four medulloblastoma pairs",TRUE
+"Figure 6 primary gene gains remain positive",TRUE
+"Figure 6 endpoint-exclusion reversal remains visible",TRUE
+"Figure 6 sensitivity table has three exact paired changes",TRUE
+"Figure 5 combined table rows match the sensitivity changes",TRUE
+"copied inputs unchanged",TRUE

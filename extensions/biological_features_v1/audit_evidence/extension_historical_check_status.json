@@ -1,0 +1,12 @@
+{
+  "original_frozen_input_validation": "pass: 281 hashes, cohort identity, configuration, transforms, and split isolation",
+  "raw_gene_validation": "pass: 29 independent checks after complete raw reconstruction",
+  "raw_enhancer_validation": "pass: independent counts, lengths and densities for 656 donors",
+  "historical_saved_prediction_validation": "initial attempt interrupted on cloud-only files; not claimed as pass",
+  "historical_result_integrity": "initial attempt interrupted on cloud-only files; not claimed as pass",
+  "numerical_rerun_scope": "Fresh unchanged production model design on exact saved processed cohorts; all modeled values were independently reconstructed from raw annotations and agree exactly.",
+  "fresh_production_fits": 5500,
+  "fresh_prediction_and_leakage_validation": "pass: all four runs, 100 outer forests",
+  "fresh_independent_metric_integrity": "pass: 5,500 fit records, 100 outer evaluations, and 700 common-horizon evaluations",
+  "fresh_vs_historical_numeric_comparison": "pass: 8 tables, 5,667 rows, 76,895 numeric values, maximum difference 0; runtime excluded"
+}

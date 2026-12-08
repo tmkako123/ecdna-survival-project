@@ -1,0 +1,3 @@
+"column","csv_changed_values","max_csv_difference","raw_matches_forest_identically","csv_matches_forest_identically"
+"age",0,0,TRUE,FALSE
+"log_cn",106,5.32907051820075e-15,TRUE,FALSE

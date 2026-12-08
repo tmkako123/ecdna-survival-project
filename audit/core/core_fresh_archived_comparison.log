@@ -1,0 +1,13 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+                              table rows max_numeric_difference passed
+1        full real_inner_scores.csv  540                      0   TRUE
+2       full real_outer_metrics.csv   10                      0   TRUE
+3 sensitivity real_inner_scores.csv  540                      0   TRUE
+4       sensitivity overall summary    2                      0   TRUE
+5                     pilot summary    3                      0   TRUE
+Runtime excluded; all other compared values reproduced to1e-12.

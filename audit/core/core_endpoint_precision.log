@@ -1,0 +1,14 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+  mechanism changed_observed_times changed_true_event_times changed_events
+1   context                    315                      351              0
+2      null                      0                        0              0
+3    smooth                   1058                     1385              0
+  mechanism    max_time_difference max_true_event_difference
+1   context 1.2505552149377763e-12    1.2505552149377763e-12
+2      null 0.0000000000000000e+00    0.0000000000000000e+00
+3    smooth 1.8189894035458565e-12    2.7284841053187847e-12

@@ -1,0 +1,10 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+2026-12-08 00:14:52.217 R[44465:33903595] XType: Using static font registry.
+Combined review complete: /private/var/folders/dy/2l_7mbcx2px6syk6g96t38m80000gn/T/Rtmp2wF8mF/endpoint_reconstruction_test_adb15ea2e99b/results/combined_review
+Combined review complete: /private/var/folders/dy/2l_7mbcx2px6syk6g96t38m80000gn/T/Rtmp2wF8mF/endpoint_reconstruction_test_adb15ea2e99b/results/combined_review
+PASS: endpoint export matches the raw generator exactly as CSV text; processed-CSV perturbation leaves it unchanged; 153 integrity checks pass.

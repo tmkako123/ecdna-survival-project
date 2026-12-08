@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "inner_fits": 40,
+  "outer_fits": 10,
+  "checkpoints": 50,
+  "outer_folds": 2,
+  "inner_folds": 2,
+  "models": 5,
+  "trees": 20,
+  "scientific_results": false
+}

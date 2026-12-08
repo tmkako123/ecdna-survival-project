@@ -1,0 +1,9 @@
+"table","rows","max_numeric_difference","passed"
+"full real_inner_scores.csv",540,0,TRUE
+"full real_outer_metrics.csv",10,0,TRUE
+"sensitivity real_inner_scores.csv",540,0,TRUE
+"sensitivity overall summary",2,0,TRUE
+"pilot summary",3,0,TRUE
+"simulation simulation_metrics.csv",1140,0,TRUE
+"simulation simulation_parameter_contrasts.csv",15,0,TRUE
+"simulation simulation_outcome_diagnostics.csv",60,0,TRUE

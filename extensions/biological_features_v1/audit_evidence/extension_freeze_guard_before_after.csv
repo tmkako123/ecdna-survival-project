@@ -1,0 +1,7 @@
+version,mode,exit_code,manifest_preserved
+historical,primary,1,True
+historical,sensitivity,0,False
+historical,smoke,0,False
+corrected,primary,1,True
+corrected,sensitivity,1,True
+corrected,smoke,1,True

@@ -1,0 +1,14 @@
+[
+  {
+    "step": "summary",
+    "exit_code": 0
+  },
+  {
+    "step": "predictions",
+    "exit_code": 0
+  },
+  {
+    "step": "integrity",
+    "exit_code": 0
+  }
+]

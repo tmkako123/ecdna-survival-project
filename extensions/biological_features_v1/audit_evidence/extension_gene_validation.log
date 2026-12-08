@@ -1,0 +1,67 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+                                                                      check
+                                                   656 frozen-cohort donors
+                                             Unique and unchanged donor IDs
+                                         148 recorded ecDNA-positive donors
+                               Recorded status matches frozen CN definition
+                                           241 unique source ecDNA features
+                                    4208 unique source feature-gene records
+                   No missing derived values in this fully annotated cohort
+                                     All gene CN values finite and positive
+                                               15 explicit no-gene features
+                                    91 explicit no-source-oncogene features
+                    Two positive donors explicitly carry no annotated genes
+                                  all_genes union count from raw gene table
+                                          all_genes log2(1+count) transform
+                            source_oncogene union count from raw gene table
+                                    source_oncogene log2(1+count) transform
+                                        source_oncogene per-gene-max CN sum
+                                        source_oncogene per-gene-max CN max
+                                   cgc_gene union count from raw gene table
+                                           cgc_gene log2(1+count) transform
+                               cgc_oncogene union count from raw gene table
+                                       cgc_oncogene log2(1+count) transform
+                                           cgc_oncogene per-gene-max CN sum
+                                           cgc_oncogene per-gene-max CN max
+                         cgc_tier1_oncogene union count from raw gene table
+                                 cgc_tier1_oncogene log2(1+count) transform
+                                     cgc_tier1_oncogene per-gene-max CN sum
+                                     cgc_tier1_oncogene per-gene-max CN max
+                         Recorded negatives retain structural zero features
+ Every positive source annotation complete; no missing-to-zero substitution
+ passed
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+   TRUE
+All 29 independent gene-feature checks passed.

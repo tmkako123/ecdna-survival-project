@@ -1,0 +1,682 @@
+[
+  {
+    "check": "13 PDF exports",
+    "passed": true,
+    "detail": "13"
+  },
+  {
+    "check": "12 PNG exports",
+    "passed": true,
+    "detail": "12"
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "03_simulation_matched_effects.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "03_simulation_matched_effects.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "03_simulation_matched_effects.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "03_simulation_matched_effects.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "03_simulation_matched_effects.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "04_common_horizon_comparison.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "04_common_horizon_comparison.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "04_common_horizon_comparison.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "04_common_horizon_comparison.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "04_common_horizon_comparison.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "05_dumbbell_within_cancer.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "05_dumbbell_within_cancer.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "05_dumbbell_within_cancer.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "05_dumbbell_within_cancer.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "05_dumbbell_within_cancer.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "06_cohort_and_copy_number.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "06_cohort_and_copy_number.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "06_cohort_and_copy_number.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "06_cohort_and_copy_number.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "06_cohort_and_copy_number.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07_tuning_primary.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07_tuning_primary.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07_tuning_primary.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07_tuning_primary.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "07_tuning_primary.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "08_tuning_sensitivity.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "08_tuning_sensitivity.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "08_tuning_sensitivity.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "08_tuning_sensitivity.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "08_tuning_sensitivity.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "09_simulation_tuning_surface.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "09_simulation_tuning_surface.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "09_simulation_tuning_surface.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "09_simulation_tuning_surface.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "09_simulation_tuning_surface.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "11_tree_count_pilot.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "11_tree_count_pilot.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "11_tree_count_pilot.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "11_tree_count_pilot.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "11_tree_count_pilot.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.pdf: page 1 embedded /AAAAAB+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.pdf: page 1 embedded /AAAAAC+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page count",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 1 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 1 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 1 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 1 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 2 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 2 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 2 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 2 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 3 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 3 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 3 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 3 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 4 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 4 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 4 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 4 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 5 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 5 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 5 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 5 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 6 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 6 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 6 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 6 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 7 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 7 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 7 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 7 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 8 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 8 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 8 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 8 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 9 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 9 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 9 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 9 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 10 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 10 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 10 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 10 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 11 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 11 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 11 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 11 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 12 ratio",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 12 searchable text",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 12 embedded /AAAAAC+Helvetica-Bold",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "RSF_figures_presentation_v2.pdf: page 12 embedded /AAAAAB+Helvetica",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "01_dumbbell_heldout_discrimination.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "02_dumbbell_heldout_prediction_error.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "03_simulation_matched_effects.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "03_simulation_matched_effects.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "04_common_horizon_comparison.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "04_common_horizon_comparison.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "05_dumbbell_within_cancer.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "05_dumbbell_within_cancer.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "06_cohort_and_copy_number.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "06_cohort_and_copy_number.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "07_tuning_primary.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "07_tuning_primary.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "08_tuning_sensitivity.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "08_tuning_sensitivity.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "09_simulation_tuning_surface.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "09_simulation_tuning_surface.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "10_accuracy_runtime_tradeoff.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "11_tree_count_pilot.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "11_tree_count_pilot.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.png: dimensions",
+    "passed": true,
+    "detail": "(4000, 2250)"
+  },
+  {
+    "check": "12_simulation_parameter_contrasts.png: 300 pixels/inch at declared size",
+    "passed": true,
+    "detail": "4,000 x 2,250 pixels; optional DPI metadata: not stored by Quartz"
+  },
+  {
+    "check": "R numerical/plot validation",
+    "passed": true,
+    "detail": "44 checks"
+  }
+]

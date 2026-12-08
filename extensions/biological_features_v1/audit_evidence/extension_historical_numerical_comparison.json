@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "tables_compared": 8,
+  "rows_compared": 5667,
+  "numeric_values_compared": 76895,
+  "maximum_absolute_difference": 0.0,
+  "timing_values_excluded": true,
+  "raw_annotation_reconstruction_verified_separately": true
+}

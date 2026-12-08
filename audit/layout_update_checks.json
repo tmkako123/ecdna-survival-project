@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "scope": "Plotting-folder rename and user-requested slide-deck removal; no model refits in this layout update.",
+  "plotting_directory": "figure_plotting",
+  "presentation_directory_present": false,
+  "source_count": 62,
+  "python_count": 16,
+  "r_count": 46,
+  "source_parse_passed": true,
+  "all_source_files_listed_in_readme": true,
+  "plotting_checks": {
+    "figure_validation.csv": 76,
+    "supplementary_validation.csv": 19
+  },
+  "export_checks": [
+    {
+      "figure": "Figure_5_biological_added_value",
+      "passed": true,
+      "width_mm": 183.00001499999996,
+      "height_mm": 137.99999916666667,
+      "pixels": [
+        4322,
+        3259
+      ],
+      "effective_dpi": [
+        599.8841038346363,
+        599.8449311584839
+      ]
+    },
+    {
+      "figure": "Figure_6_biological_context",
+      "passed": true,
+      "width_mm": 183.00001499999996,
+      "height_mm": 129.99998694444443,
+      "pixels": [
+        4322,
+        3070
+      ],
+      "effective_dpi": [
+        599.8841038346363,
+        599.8308294701901
+      ]
+    },
+    {
+      "figure": "Figure_5_biological_extension",
+      "passed": true,
+      "width_mm": 183.00001499999996,
+      "height_mm": 183.99999888888885,
+      "pixels": [
+        4322,
+        4346
+      ],
+      "effective_dpi": [
+        599.8841038346363,
+        599.9369601445469
+      ]
+    },
+    {
+      "figure": "Figure_S1_supplementary",
+      "passed": true,
+      "width_mm": 183.00001499999996,
+      "height_mm": 148.00001444444445,
+      "pixels": [
+        4322,
+        3496
+      ],
+      "effective_dpi": [
+        599.8841038346363,
+        599.9891306316914
+      ]
+    }
+  ],
+  "old_output_directory_created": false,
+  "rendering_workspace": "Separate disposable copy with the two required cohort inputs; individual-level data were not added to the submission package."
+}

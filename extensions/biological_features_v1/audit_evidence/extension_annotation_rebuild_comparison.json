@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "tables_compared": 12,
+  "modeled_cohort_columns_exactly_equal": true,
+  "max_auxiliary_roundoff_difference": 9.947598300641403e-14,
+  "gene_independent_checks": 29,
+  "enhancer_independently_verified_donors": 656,
+  "gene_builder": "corrected deterministic auxiliary sums"
+}

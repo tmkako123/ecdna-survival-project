@@ -1,0 +1,81 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+Metric unit tests passed (KM, Uno C, IPCW Brier, oracle error, guards).
+Simulation tests passed.
+Core unit tests passed (folds, grid, step curves, tiny forest, outcome isolation).
+Completed outer fold 1/5: clinical
+Completed outer fold 1/5: clinical_ecdna
+Completed outer fold 2/5: clinical
+Completed outer fold 2/5: clinical_ecdna
+Completed outer fold 3/5: clinical
+Completed outer fold 3/5: clinical_ecdna
+Completed outer fold 4/5: clinical
+Completed outer fold 4/5: clinical_ecdna
+Completed outer fold 5/5: clinical
+Completed outer fold 5/5: clinical_ecdna
+Completed simulation null, replicate 1/20
+Completed simulation smooth, replicate 1/20
+Completed simulation context, replicate 1/20
+Completed simulation null, replicate 2/20
+Completed simulation smooth, replicate 2/20
+Completed simulation context, replicate 2/20
+Completed simulation null, replicate 3/20
+Completed simulation smooth, replicate 3/20
+Completed simulation context, replicate 3/20
+Completed simulation null, replicate 4/20
+Completed simulation smooth, replicate 4/20
+Completed simulation context, replicate 4/20
+Completed simulation null, replicate 5/20
+Completed simulation smooth, replicate 5/20
+Completed simulation context, replicate 5/20
+Completed simulation null, replicate 6/20
+Completed simulation smooth, replicate 6/20
+Completed simulation context, replicate 6/20
+Completed simulation null, replicate 7/20
+Completed simulation smooth, replicate 7/20
+Completed simulation context, replicate 7/20
+Completed simulation null, replicate 8/20
+Completed simulation smooth, replicate 8/20
+Completed simulation context, replicate 8/20
+Completed simulation null, replicate 9/20
+Completed simulation smooth, replicate 9/20
+Completed simulation context, replicate 9/20
+Completed simulation null, replicate 10/20
+Completed simulation smooth, replicate 10/20
+Completed simulation context, replicate 10/20
+Completed simulation null, replicate 11/20
+Completed simulation smooth, replicate 11/20
+Completed simulation context, replicate 11/20
+Completed simulation null, replicate 12/20
+Completed simulation smooth, replicate 12/20
+Completed simulation context, replicate 12/20
+Completed simulation null, replicate 13/20
+Completed simulation smooth, replicate 13/20
+Completed simulation context, replicate 13/20
+Completed simulation null, replicate 14/20
+Completed simulation smooth, replicate 14/20
+Completed simulation context, replicate 14/20
+Completed simulation null, replicate 15/20
+Completed simulation smooth, replicate 15/20
+Completed simulation context, replicate 15/20
+Completed simulation null, replicate 16/20
+Completed simulation smooth, replicate 16/20
+Completed simulation context, replicate 16/20
+Completed simulation null, replicate 17/20
+Completed simulation smooth, replicate 17/20
+Completed simulation context, replicate 17/20
+Completed simulation null, replicate 18/20
+Completed simulation smooth, replicate 18/20
+Completed simulation context, replicate 18/20
+Completed simulation null, replicate 19/20
+Completed simulation smooth, replicate 19/20
+Completed simulation context, replicate 19/20
+Completed simulation null, replicate 20/20
+Completed simulation smooth, replicate 20/20
+Completed simulation context, replicate 20/20
+2026-12-08 00:06:46.202 R[38106:33864419] XType: Using static font registry.
+Completed full; outputs: /Users/twilightsparkle/Documents/ChatGPT/Graduate Courses/output/project2_source_audit_20261207/working_project/results/audit_full_20261207

@@ -1,0 +1,12 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+PASS: supplemental integrity checks primary repeat 1
+PASS: supplemental integrity checks primary repeat 2
+PASS: supplemental integrity checks primary repeat 3
+PASS: supplemental integrity checks sensitivity repeat 1
+PASS: 5,500 fit records; 100 independently recalculated outer evaluations; 700 common-horizon evaluations; summary table consistency.
+Saved supplemental validation record: /Users/twilightsparkle/Documents/ChatGPT/Graduate Courses/output/project2_source_audit_20261207/audit_logs/extension_fresh_result_integrity.csv

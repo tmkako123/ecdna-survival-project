@@ -1,0 +1,15 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+  column csv_changed_values     max_csv_difference
+1    age                  0 0.0000000000000000e+00
+2 log_cn                106 5.3290705182007514e-15
+  raw_matches_forest_identically csv_matches_forest_identically
+1                           TRUE                          FALSE
+2                           TRUE                          FALSE
+Risk changes from round-tripping cohort to CSV: 13 of 524 
+  stored_apparent_C        raw_replay_C          difference 
+0.67846645700672592 0.67846645700672592 0.00000000000000000 

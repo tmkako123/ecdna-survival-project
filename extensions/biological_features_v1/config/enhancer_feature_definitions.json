@@ -1,0 +1,30 @@
+{
+  "primary_model_feature": "log_direct_enhancer_density",
+  "scientific_definition": "Density of reference FANTOM5 permissive enhancer intervals overlapping the union of reconstructed ecDNA genomic segments for a donor.",
+  "genome_assembly": "PCAWG GRCh37 exact feature BEDs and FANTOM5 hg19 reference intervals. No GRCh38 CCLE coordinates are mixed in.",
+  "coordinate_convention": "All intervals remain BED 0-based, half-open. Positive overlap requires enhancer_start < ecDNA_end and enhancer_end > ecDNA_start. Touching only is not counted.",
+  "donor_union": "Merge overlapping or adjacent intervals across all ecDNA-classified features for the donor before counting. Each enhancer ID contributes once per donor even if it overlaps several ecDNA features or segments.",
+  "formula": "log_direct_enhancer_density = log2(1 + 1000000 * unique_overlapping_enhancer_count / ecDNA_union_length_bp), among recorded ecDNA-positive donors.",
+  "negative_coding": "Recorded ecDNA-negative donors have structural zero count and ecDNA span. Their physical enhancer density is undefined and left blank in direct_enhancer_density_per_mb. The separate model variable is encoded zero, with direct_enhancer_density_defined=0. This hurdle-style coding permits use of the full cohort alongside copy number, which already identifies recorded carriers.",
+  "positive_zero_coding": "A positive donor with valid ecDNA intervals and no overlapping FANTOM5 enhancer has a measured count and density of zero. This is not annotation missingness.",
+  "missing_coding": "Missing positive-donor feature records or invalid BED intervals stop the pipeline. No absent positive annotation is imputed to zero.",
+  "supporting_features": {
+    "direct_enhancer_count": "Number of unique FANTOM5 enhancer IDs overlapping donor-union ecDNA.",
+    "direct_ecdna_union_bp": "Total nonduplicated genomic span of donor ecDNA segments; not copy-number-weighted DNA abundance and not physical circular molecule length.",
+    "direct_enhancer_covered_bp": "Number of ecDNA-union bases covered by at least one FANTOM5 enhancer; overlapping enhancer records do not double-count bases.",
+    "direct_enhancer_coverage_fraction": "Covered union bases / total ecDNA union bases for recorded carriers.",
+    "direct_enhancer_hits_repeated_across_features": "Sum of per-feature unique enhancer counts minus donor-union unique enhancer count; diagnoses double-counting in naive feature sums.",
+    "direct_enhancer_feature_max_density_per_mb": "Largest per-feature density, retained as a documented alternative rather than primary feature. Sensitive to tiny feature length and number of features.",
+    "log_direct_ecdna_union_bp": "log2(1 + ecDNA union base pairs), available for a prespecified size-adjusted sensitivity model."
+  },
+  "distinction_from_previous_master": "Previous enhancer columns describe reference neighborhoods around ecDNA-carried oncogene bodies at five flank widths (50 kb, 100 kb, 250 kb, 500 kb, 1 Mb). They are not TSS-only windows and are not clipped to ecDNA. Summing neighborhoods or nested scales double-counts reference enhancers. The new feature instead measures direct reconstructed-ecDNA/reference-enhancer overlap.",
+  "legacy_missingness": "In the frozen 656-patient cohort, 35/148 positive donors lack previous oncogene-window annotations: 33 have no recorded oncogene and two carry legacy aliases MYST3 or MYCL1. Their direct ecDNA intervals are available independently of gene-symbol resolution.",
+  "interpretation_limits": [
+    "FANTOM5 is a reference atlas, not tumour-matched H3K27ac, enhancer activity, transcription, or protein-occupancy measurement.",
+    "Coordinate overlap does not prove enhancer function, oncogene regulation, chromosome hitchhiking, or a causal survival effect.",
+    "A reconstructed donor genomic union does not preserve circle topology, enhancer-gene adjacency after rearrangement, or the multiplicity of overlapping physical molecules.",
+    "Retain the frozen ecDNA-negative ascertainment caveat from the original cohort. This annotation step does not independently establish negative ecDNA calls.",
+    "Count and density may depend on interval span and reconstruction quality. A prespecified span-adjusted sensitivity analysis is appropriate; do not choose annotation scale by outcome significance."
+  ],
+  "reproducibility": "First-run snapshots, SHA-256 manifest, exact feature BEDs, reference enhancer atlas, donor-union coordinates, donor-enhancer pairs, per-feature recomputation, and legacy count discrepancies are saved. Run python3 src/build_enhancer_features.py from the package to rebuild using only snapshots."
+}

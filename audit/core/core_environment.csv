@@ -1,0 +1,5 @@
+"package","version","R_version"
+"randomForestSRC","3.6.2","R version 4.5.2 (2025-10-31)"
+"survival","3.8.6","R version 4.5.2 (2025-10-31)"
+"jsonlite","2.0.0","R version 4.5.2 (2025-10-31)"
+"ggplot2","4.0.2","R version 4.5.2 (2025-10-31)"

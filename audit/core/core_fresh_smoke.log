@@ -1,0 +1,18 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+Metric unit tests passed (KM, Uno C, IPCW Brier, oracle error, guards).
+Simulation tests passed.
+Core unit tests passed (folds, grid, step curves, tiny forest, outcome isolation).
+Completed outer fold 1/2: clinical
+Completed outer fold 1/2: clinical_ecdna
+Completed outer fold 2/2: clinical
+Completed outer fold 2/2: clinical_ecdna
+Completed simulation null, replicate 1/1
+Completed simulation smooth, replicate 1/1
+Completed simulation context, replicate 1/1
+2026-12-07 23:51:56.185 R[36311:33854573] XType: Using static font registry.
+Completed smoke; outputs: /Users/twilightsparkle/Documents/ChatGPT/Graduate Courses/output/project2_source_audit_20261207/working_project/results/audit_smoke_20261207

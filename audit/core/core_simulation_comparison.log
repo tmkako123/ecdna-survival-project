@@ -1,0 +1,14 @@
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+                                          table rows max_numeric_difference
+6             simulation simulation_metrics.csv 1140                      0
+7 simulation simulation_parameter_contrasts.csv   15                      0
+8 simulation simulation_outcome_diagnostics.csv   60                      0
+  passed
+6   TRUE
+7   TRUE
+8   TRUE

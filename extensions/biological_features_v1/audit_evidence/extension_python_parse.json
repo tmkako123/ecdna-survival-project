@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "files": [
+    "src/audit_gene_symbol_renames.py",
+    "src/audit_next_feature_resources.py",
+    "src/build_enhancer_features.py",
+    "src/build_gene_features.py",
+    "src/prepare_processed_only_audit.py",
+    "src/test_enhancer_features.py",
+    "src/test_freeze_manifest.py",
+    "src/test_gene_sum_reproducibility.py",
+    "src/validate_figure_exports.py"
+  ]
+}

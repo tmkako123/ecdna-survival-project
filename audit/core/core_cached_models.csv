@@ -1,0 +1,4 @@
+"feature_set","fold","uno_c","ibs","passed"
+"clinical",3,0.655336591193784,0.158633222080242,TRUE
+"clinical_ecdna",3,0.648693806607362,0.157478950938191,TRUE
+"clinical_ecdna",4,0.644303747316366,0.169347164713524,TRUE

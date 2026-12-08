@@ -1,0 +1,44 @@
+[
+  {
+    "figure": "Figure_5_biological_added_value",
+    "passed": true,
+    "width_mm": 183.00001499999996,
+    "height_mm": 137.99999916666667,
+    "pixels": [
+      4322,
+      3259
+    ],
+    "effective_dpi": [
+      599.8841038346363,
+      599.8449311584839
+    ]
+  },
+  {
+    "figure": "Figure_6_biological_context",
+    "passed": true,
+    "width_mm": 183.00001499999996,
+    "height_mm": 129.99998694444443,
+    "pixels": [
+      4322,
+      3070
+    ],
+    "effective_dpi": [
+      599.8841038346363,
+      599.8308294701901
+    ]
+  },
+  {
+    "figure": "Figure_5_biological_extension",
+    "passed": true,
+    "width_mm": 183.00001499999996,
+    "height_mm": 183.99999888888885,
+    "pixels": [
+      4322,
+      4346
+    ],
+    "effective_dpi": [
+      599.8841038346363,
+      599.9369601445469
+    ]
+  }
+]

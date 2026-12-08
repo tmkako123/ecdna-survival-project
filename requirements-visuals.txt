@@ -1,0 +1,4 @@
+# Optional: figure-export checks use these packages.
+# Core R modeling and Python annotation builders do not require this file.
+Pillow
+pypdf

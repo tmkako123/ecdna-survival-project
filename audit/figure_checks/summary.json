@@ -1,0 +1,17 @@
+{
+  "audit_started": "2026-12-07",
+  "completed": "2026-12-08",
+  "publication_checks": 19,
+  "biological_checks": 76,
+  "supplementary_checks": 19,
+  "presentation_book_R_checks": 44,
+  "presentation_book_export_checks": 136,
+  "talk_result_panels": 8,
+  "talk_slides": 18,
+  "drawing_scripts": "all prerequisite scripts executed successfully",
+  "clean_supplementary_output_directory": "passed",
+  "alternate_font_resolution_and_measurement": "DejaVu Sans passed; full Linux build not run",
+  "visual_review": "Current combined Figure5 and combined supplementary S1 rendered and inspected; no missing plotted groups or clipped values observed. Full slide visual review is outside this code audit.",
+  "scientific_estimates_modified": false,
+  "python_visualization_files_parsed": 9
+}
